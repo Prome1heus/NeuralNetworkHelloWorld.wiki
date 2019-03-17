@@ -1,0 +1,1 @@
+Creates a new Matrix of size rows x columns filled with zeros.
