@@ -1,0 +1,1 @@
+Transforms the vector into a vertical Matrix of size v.size() x 1.
